@@ -1,0 +1,467 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechNova - Learn Technology</title>
+
+    <link rel="stylesheet" href="bootstrap-5.3.9-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="my.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#">TechNova</a>
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNavbar">
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="#home">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#courses">Courses</a>
+                </li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#"
+                        data-bs-toggle="dropdown">Explore</a>
+
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#about">About Us</a></li>
+                        <li><a class="dropdown-item" href="#register">Register</a></li>
+                        <li><a class="dropdown-item" href="#faq">FAQs</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">Contact</a>
+                </li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+<!-- HERO SECTION -->
+<section id="home" class="hero-section text-center text-white">
+    <div class="container">
+        <h1 class="display-3 fw-bold">Learn. Create. Innovate.</h1>
+
+        <p class="lead mt-3">
+            Develop your skills and build your future with technology.
+        </p>
+
+        <a href="#courses" class="btn btn-primary btn-lg mt-3">
+            Explore Courses
+        </a>
+
+        <button class="btn btn-outline-light btn-lg mt-3 ms-2"
+            data-bs-toggle="modal" data-bs-target="#welcomeModal">
+            Learn More
+        </button>
+    </div>
+</section>
+
+
+<!-- WELCOME MODAL -->
+<div class="modal fade" id="welcomeModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h5 class="modal-title">Welcome to TechNova</h5>
+                <button class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+
+            <div class="modal-body">
+                Start your learning journey with our technology courses.
+            </div>
+
+            <div class="modal-footer">
+                <button class="btn btn-primary" data-bs-dismiss="modal">
+                    Get Started
+                </button>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+<!-- ABOUT SECTION -->
+<section id="about" class="container py-5 text-center">
+    <h2 class="section-title">About TechNova</h2>
+
+    <p class="text-muted mt-3">
+        TechNova is a learning platform designed to help students
+        develop practical skills in programming, web development
+        and modern technology.
+    </p>
+</section>
+
+
+<!-- COURSES -->
+<section id="courses" class="bg-light py-5">
+    <div class="container">
+
+        <h2 class="section-title text-center mb-4">Our Courses</h2>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="card course-card h-100">
+                    <img src="https://placehold.co/600x350/0d6efd/ffffff?text=Web+Development"
+                        class="card-img-top" alt="Web Development">
+
+                    <div class="card-body">
+                        <h5 class="card-title">Web Development</h5>
+                        <p class="card-text">
+                            Learn HTML, CSS and Bootstrap to create modern websites.
+                        </p>
+                        <a href="#register" class="btn btn-primary">Join Course</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card course-card h-100">
+                    <img src="https://placehold.co/600x350/198754/ffffff?text=Programming"
+                        class="card-img-top" alt="Programming">
+
+                    <div class="card-body">
+                        <h5 class="card-title">Programming</h5>
+                        <p class="card-text">
+                            Improve your problem-solving skills through programming.
+                        </p>
+                        <a href="#register" class="btn btn-primary">Join Course</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card course-card h-100">
+                    <img src="https://placehold.co/600x350/6610f2/ffffff?text=UI+Design"
+                        class="card-img-top" alt="UI Design">
+
+                    <div class="card-body">
+                        <h5 class="card-title">UI/UX Design</h5>
+                        <p class="card-text">
+                            Learn to design attractive and user-friendly interfaces.
+                        </p>
+                        <a href="#register" class="btn btn-primary">Join Course</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- REGISTRATION FORM -->
+<section id="register" class="container py-5">
+
+    <h2 class="section-title text-center mb-4">
+        Student Registration
+    </h2>
+
+    <div class="form-card mx-auto">
+
+        <form class="row g-3 needs-validation" novalidate>
+
+            <div class="col-md-6">
+                <label class="form-label">Full Name</label>
+                <input type="text" class="form-control" required>
+                <div class="invalid-feedback">Enter your name.</div>
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label">Email Address</label>
+                <input type="email" class="form-control" required>
+                <div class="invalid-feedback">Enter a valid email.</div>
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label">Password</label>
+                <input type="password" class="form-control" required>
+                <div class="invalid-feedback">Enter your password.</div>
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label">Select Course</label>
+                <select class="form-select" required>
+                    <option value="">Choose Course</option>
+                    <option>Web Development</option>
+                    <option>Programming</option>
+                    <option>UI/UX Design</option>
+                </select>
+                <div class="invalid-feedback">Select a course.</div>
+            </div>
+
+            <div class="col-12">
+                <div class="form-check">
+                    <input type="checkbox" class="form-check-input" required>
+                    <label class="form-check-label">
+                        I agree to the terms and conditions.
+                    </label>
+                    <div class="invalid-feedback">
+                        Please accept the terms.
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 text-center">
+                <button class="btn btn-success px-4" type="submit">
+                    Register Now
+                </button>
+
+                <button class="btn btn-secondary px-4" type="reset">
+                    Reset
+                </button>
+            </div>
+
+        </form>
+    </div>
+</section>
+
+
+<!-- TABS -->
+<section class="container py-5">
+
+    <h2 class="section-title text-center mb-4">Explore TechNova</h2>
+
+    <ul class="nav nav-pills justify-content-center mb-3">
+        <li class="nav-item">
+            <button class="nav-link active" data-bs-toggle="pill"
+                data-bs-target="#tab-home">Learning</button>
+        </li>
+
+        <li class="nav-item">
+            <button class="nav-link" data-bs-toggle="pill"
+                data-bs-target="#tab-skills">Skills</button>
+        </li>
+
+        <li class="nav-item">
+            <button class="nav-link" data-bs-toggle="pill"
+                data-bs-target="#tab-career">Career</button>
+        </li>
+    </ul>
+
+    <div class="tab-content text-center border rounded p-4">
+
+        <div class="tab-pane fade show active" id="tab-home">
+            <h5>Learn New Technologies</h5>
+            <p>Discover new concepts through practical learning.</p>
+        </div>
+
+        <div class="tab-pane fade" id="tab-skills">
+            <h5>Develop Your Skills</h5>
+            <p>Build technical and problem-solving skills.</p>
+        </div>
+
+        <div class="tab-pane fade" id="tab-career">
+            <h5>Build Your Career</h5>
+            <p>Prepare yourself for opportunities in technology.</p>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- COURSE TABLE -->
+<section class="container py-5">
+
+    <h2 class="section-title text-center mb-4">Course Information</h2>
+
+    <div class="table-responsive">
+        <table class="table table-striped table-bordered text-center">
+
+            <thead class="table-dark">
+                <tr>
+                    <th>Course</th>
+                    <th>Duration</th>
+                    <th>Level</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Web Development</td>
+                    <td>3 Months</td>
+                    <td>Beginner</td>
+                </tr>
+
+                <tr>
+                    <td>Programming</td>
+                    <td>4 Months</td>
+                    <td>Intermediate</td>
+                </tr>
+
+                <tr>
+                    <td>UI/UX Design</td>
+                    <td>2 Months</td>
+                    <td>Beginner</td>
+                </tr>
+            </tbody>
+
+        </table>
+    </div>
+</section>
+
+
+<!-- FAQ ACCORDION -->
+<section id="faq" class="bg-light py-5">
+
+    <div class="container">
+
+        <h2 class="section-title text-center mb-4">
+            Frequently Asked Questions
+        </h2>
+
+        <div class="accordion" id="faqAccordion">
+
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button" data-bs-toggle="collapse"
+                        data-bs-target="#faq1">
+                        What is TechNova?
+                    </button>
+                </h2>
+
+                <div id="faq1" class="accordion-collapse collapse show"
+                    data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        TechNova is a technology learning platform.
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed"
+                        data-bs-toggle="collapse" data-bs-target="#faq2">
+                        Are the courses beginner friendly?
+                    </button>
+                </h2>
+
+                <div id="faq2" class="accordion-collapse collapse"
+                    data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        Yes, our courses are suitable for beginners.
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed"
+                        data-bs-toggle="collapse" data-bs-target="#faq3">
+                        How can I register?
+                    </button>
+                </h2>
+
+                <div id="faq3" class="accordion-collapse collapse"
+                    data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        Fill in the registration form on this website.
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- CONTACT AND TOAST -->
+<section id="contact" class="container py-5 text-center">
+
+    <h2 class="section-title">Contact Us</h2>
+
+    <p class="text-muted">
+        Have questions? Get in touch with our team.
+    </p>
+
+    <button class="btn btn-primary" id="contactButton">
+        Send Message
+    </button>
+
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+
+        <div id="contactToast" class="toast">
+            <div class="toast-header">
+                <strong class="me-auto">TechNova</strong>
+                <button class="btn-close" data-bs-dismiss="toast"></button>
+            </div>
+
+            <div class="toast-body">
+                Thank you for contacting us!
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white text-center py-4">
+
+    <h5>TechNova</h5>
+
+    <p class="mb-1">Learn Today, Lead Tomorrow.</p>
+
+    <p class="mb-0">
+        &copy; 2026 TechNova. All Rights Reserved.
+    </p>
+
+</footer>
+
+
+<!-- JAVASCRIPT -->
+<script src="bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+
+    // Registration Form Validation
+    const forms = document.querySelectorAll('.needs-validation');
+
+    forms.forEach(function(form) {
+        form.addEventListener('submit', function(event) {
+
+            if (!form.checkValidity()) {
+                event.preventDefault();
+                event.stopPropagation();
+            }
+
+            form.classList.add('was-validated');
+
+        });
+    });
+
+
+    // Contact Toast
+    document.getElementById('contactButton').addEventListener('click', function() {
+
+        const toastElement = document.getElementById('contactToast');
+        const toast = new bootstrap.Toast(toastElement);
+
+        toast.show();
+
+    });
+
+</script>
+
+</body>
+</html>
